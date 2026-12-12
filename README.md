@@ -16,6 +16,10 @@ A multi-screen Flutter unit converter app in [`main.dart`](main.dart) featuring 
   - Output formatted with `fmt()` to up to 4 decimal places.
 - **Startup Checks**: `main()` prints and asserts 6 conversion checks (`1 km = 1000 m`, `1 mile = 1609.344 m`, `1 kg = 1000 g`, `1 lb = 0.45359237 kg`, `100 C = 212 F`, `212 F = 100 C`) before launching the app.
 
+## Screenshots
+
+![Home Screen](screenshots/home.png)
+
 ## Running
 
 Paste the contents of [`main.dart`](main.dart) into [DartPad](https://dartpad.dev) or run it inside a Flutter project.
