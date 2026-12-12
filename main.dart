@@ -21,6 +21,12 @@ final cats = <(String, List<String>, Conv)>[
   ('Temperature', ['C', 'F'], convertTemp),
 ];
 
+const icons = [
+  Icons.straighten,
+  Icons.monitor_weight_outlined,
+  Icons.thermostat,
+];
+
 String fmt(double v) => double.parse(v.toStringAsFixed(4)).toString();
 
 void main() {
@@ -53,13 +59,18 @@ class Home extends StatelessWidget {
     appBar: AppBar(title: const Text('Converters')),
     body: ListView(
       children: [
-        for (final c in cats)
-          ListTile(
-            title: Text(c.$1),
-            trailing: const Icon(Icons.chevron_right),
-            onTap: () => Navigator.push(
-              context,
-              MaterialPageRoute(builder: (_) => ConverterPage(c)),
+        for (final (i, c) in cats.indexed)
+          Card(
+            margin: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+            child: ListTile(
+              leading: Icon(icons[i]),
+              title: Text(c.$1),
+              subtitle: Text(c.$2.join(', ')),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => ConverterPage(c)),
+              ),
             ),
           ),
       ],
