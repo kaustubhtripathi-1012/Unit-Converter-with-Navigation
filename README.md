@@ -18,7 +18,7 @@ A multi-screen Flutter unit converter app in [`main.dart`](main.dart) featuring 
 
 ## Screenshots
 
-![Home Screen](screenshots/home.png)
+<img src="screenshots/home.png" alt="Home Screen" width="280" />
 
 ## Running
 
