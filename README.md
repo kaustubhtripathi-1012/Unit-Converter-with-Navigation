@@ -18,7 +18,9 @@ A multi-screen Flutter unit converter app in [`main.dart`](main.dart) featuring 
 
 ## Screenshots
 
-<img src="screenshots/home.png" alt="Home Screen" width="280" />
+| Home | Length | Weight | Temperature |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/HomePage.png" alt="Home Screen" width="200" /> | <img src="screenshots/Length.png" alt="Length Converter" width="200" /> | <img src="screenshots/Weight.png" alt="Weight Converter" width="200" /> | <img src="screenshots/Temperature.png" alt="Temperature Converter" width="200" /> |
 
 ## Running
 
